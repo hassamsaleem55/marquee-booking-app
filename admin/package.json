@@ -4,8 +4,8 @@
   "description": "Admin Panel and CMS for Marquee Booking System",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
